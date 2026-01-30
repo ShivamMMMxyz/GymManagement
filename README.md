@@ -1,6 +1,6 @@
 # GYM Management System (Gym Master)
 <h1 style="font-size:20px">Responsive Gym App Using Mern Stack</h1>
-<p><a href="https://gym-master-7.netlify.app/">View The Live Website Deployment </a></p>
+
 
 <h2 style="font-size:20px">Technology used to make this website</h2>
 
@@ -53,9 +53,7 @@ https://github.com/user-attachments/assets/a75b562c-6fbd-41dc-ae74-ac51ee858002
 
 </div>
 
- 
-<h2 style="margin-top:20px;font-size:20px">Quick Start</h2>
-<p>Fork the repository - <a href="https://github.com/abhishekrajput-web/GymMaster.git">https://github.com/abhishekrajput-web/GymMaster</a></p>
+
 
 # GYM MANAGEMENT APP 
 
